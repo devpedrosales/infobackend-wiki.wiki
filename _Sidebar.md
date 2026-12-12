@@ -5,8 +5,8 @@
 - [[Redes e VPN]]
 
 **Desenvolvimento**
-- [[Padrões de código]]
-- [[Como rodar os projetos localmente]]
+- [[Padrões]]
+- [[Rodar Projeto]]
 
 **Banco de dados**
 - [[Acessos e convenções]]
